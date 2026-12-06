@@ -1,0 +1,20 @@
+{
+  "name": "indra_ocr",
+  "package": "indra-ocr",
+  "version": "1.0.0",
+  "title": "مكتبة indra_ocr — مكتبة indra_ocr للغة APL للغة APL",
+  "description": "مكتبة indra_ocr للغة APL. كلمات عربية للغة APL تلف حزمة indra_ocr.",
+  "entry": "indra_ocr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "indra-ocr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "indra_ocr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-indra_ocr"
+}
